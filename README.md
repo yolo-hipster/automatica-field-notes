@@ -44,7 +44,7 @@ What we count:
 | Path | Contents |
 |---|---|
 | `README.md` | The questions, what we count, and the limits above |
-| `PREDICTIONS.md` | Predictions made before the data existed, each with how it will be checked and when (to come) |
+| [`PREDICTIONS.md`](PREDICTIONS.md) | Predictions made before the data existed, each with how it will be checked and when |
 | `METHOD.md` | How each number is counted (to come) |
 | `log/` | Dated notes: single observations, incidents and rule changes (to come) |
 
